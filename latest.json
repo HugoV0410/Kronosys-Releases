@@ -1,6 +1,6 @@
 {
-  "version": "3.0.3",
-  "installer_url": "https://github.com/HugoV0410/Kronosys-Releases/releases/download/v3.0.3/Kronosys-Setup-3.0.3.exe",
-  "sha256": "562a201656665414267a2f57e552397a445b3e76d347a395a177a0bad4d3146d",
-  "notes": "Kronosys 3.0.3: la nomina ya no pierde la semana de alguien que se detecto como baja. Antes, si se pasaba primero por Asistencias, Retardos o Bajas, esa persona se quedaba sin sus dias y horas extra. Nueva opcion en Parametros: domingo proporcional a los dias trabajados de lunes a sabado."
+  "version": "3.0.4",
+  "installer_url": "https://github.com/HugoV0410/Kronosys-Releases/releases/download/v3.0.4/Kronosys-Setup-3.0.4.exe",
+  "sha256": "85f1611984101e1965da845b1f8f33c81793fda0b29fe56e2a0acfd4c721a4f1",
+  "notes": "Kronosys 3.0.4: el domingo proporcional ahora cuenta los dias de la semana de la nomina, de miercoles a martes. Antes contaba de lunes a sabado: una falta del lunes de la semana pasada bajaba el domingo y el lunes y martes de esta semana no contaban."
 }
