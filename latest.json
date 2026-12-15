@@ -1,6 +1,6 @@
 {
-  "version": "3.0.4",
-  "installer_url": "https://github.com/HugoV0410/Kronosys-Releases/releases/download/v3.0.4/Kronosys-Setup-3.0.4.exe",
-  "sha256": "85f1611984101e1965da845b1f8f33c81793fda0b29fe56e2a0acfd4c721a4f1",
-  "notes": "Kronosys 3.0.4: el domingo proporcional ahora cuenta los dias de la semana de la nomina, de miercoles a martes. Antes contaba de lunes a sabado: una falta del lunes de la semana pasada bajaba el domingo y el lunes y martes de esta semana no contaban."
+  "version": "3.0.5",
+  "installer_url": "https://github.com/HugoV0410/Kronosys-Releases/releases/download/v3.0.5/Kronosys-Setup-3.0.5.exe",
+  "sha256": "c3ccdee656a4a4b2eac2423c9f09c4438c1ce9d7751e6a0f260507bf2c3139cf",
+  "notes": "Kronosys 3.0.5: horarios mixtos por persona y fecha, con calendario semanal, cortes editables, borradores y configuraciones reutilizables. Unifica la aplicación de Parámetros en Asistencias y Nómina: umbral de horas extra, días Auto y exclusión de sábado o domingo. Corrige faltas de sábado, cobertura de relojes y horas extra del domingo; mejora la detección del nocturno de fin de semana y su corte con el viernes."
 }
